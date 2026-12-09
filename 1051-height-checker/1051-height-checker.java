@@ -1,15 +1,11 @@
 class Solution {
-    public int heightChecker(int[] height) {
-        int copy[] = new int[height.length];
-        for (int i = 0; i < height.length; i++) {
-            copy[i] = height[i];
-        }
-        Arrays.sort(copy);
+    public int heightChecker(int[] heights) {
+        int[] expected = heights.clone();
+        Arrays.sort(expected);
         int count = 0;
-        for (int i = 0; i < height.length; i++) {
-            if (copy[i] != height[i]) {
+        for (int i = 0; i < heights.length; i++) {
+            if (heights[i] != expected[i])
                 count++;
-            }
         }
         return count;
     }
