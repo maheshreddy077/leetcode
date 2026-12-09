@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/maheshreddy077/leetcode/tree/master/0001-two-sum) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/maheshreddy077/leetcode/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [1051-height-checker](https://github.com/maheshreddy077/leetcode/tree/master/1051-height-checker) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/maheshreddy077/leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/maheshreddy077/leetcode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
