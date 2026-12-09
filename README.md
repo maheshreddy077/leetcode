@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/maheshreddy077/leetcode/tree/master/0001-two-sum) |
 | [1051-height-checker](https://github.com/maheshreddy077/leetcode/tree/master/1051-height-checker) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/maheshreddy077/leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [3940-limit-occurrences-in-sorted-array](https://github.com/maheshreddy077/leetcode/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -43,4 +44,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/maheshreddy077/leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [3940-limit-occurrences-in-sorted-array](https://github.com/maheshreddy077/leetcode/tree/master/3940-limit-occurrences-in-sorted-array) |
 <!---LeetCode Topics End-->
