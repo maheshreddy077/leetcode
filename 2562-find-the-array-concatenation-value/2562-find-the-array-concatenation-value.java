@@ -3,15 +3,14 @@ class Solution {
         int left = 0;
         int right = nums.length - 1;
         long result = 0;
+
         while (left <= right) {
-            String res = "";
             if (left != right) {
-                res += nums[left];
-                res += nums[right];
+                String res = nums[left] + "" + nums[right];
+                result += Long.parseLong(res);
             } else {
-                res += nums[left];
+                result += nums[left];
             }
-            result += Long.parseLong(res);
             left++;
             right--;
         }
