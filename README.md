@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1051-height-checker](https://github.com/maheshreddy077/leetcode/tree/master/1051-height-checker) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/maheshreddy077/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/maheshreddy077/leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [2562-find-the-array-concatenation-value](https://github.com/maheshreddy077/leetcode/tree/master/2562-find-the-array-concatenation-value) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/maheshreddy077/leetcode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/maheshreddy077/leetcode/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Hash Table
@@ -45,11 +46,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/maheshreddy077/leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2562-find-the-array-concatenation-value](https://github.com/maheshreddy077/leetcode/tree/master/2562-find-the-array-concatenation-value) |
 ## Two Pointers
 |  |
 | ------- |
 | [1346-check-if-n-and-its-double-exist](https://github.com/maheshreddy077/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/maheshreddy077/leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [2562-find-the-array-concatenation-value](https://github.com/maheshreddy077/leetcode/tree/master/2562-find-the-array-concatenation-value) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/maheshreddy077/leetcode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/maheshreddy077/leetcode/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Binary Search
