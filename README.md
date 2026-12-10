@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/maheshreddy077/leetcode/tree/master/0001-two-sum) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/maheshreddy077/leetcode/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [1051-height-checker](https://github.com/maheshreddy077/leetcode/tree/master/1051-height-checker) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/maheshreddy077/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/maheshreddy077/leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/maheshreddy077/leetcode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/maheshreddy077/leetcode/tree/master/3940-limit-occurrences-in-sorted-array) |
@@ -16,11 +17,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/maheshreddy077/leetcode/tree/master/0001-two-sum) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/maheshreddy077/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/maheshreddy077/leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 ## Sorting
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/maheshreddy077/leetcode/tree/master/1051-height-checker) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/maheshreddy077/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/maheshreddy077/leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 ## Counting Sort
 |  |
@@ -45,7 +48,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [1346-check-if-n-and-its-double-exist](https://github.com/maheshreddy077/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/maheshreddy077/leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/maheshreddy077/leetcode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/maheshreddy077/leetcode/tree/master/3940-limit-occurrences-in-sorted-array) |
+## Binary Search
+|  |
+| ------- |
+| [1346-check-if-n-and-its-double-exist](https://github.com/maheshreddy077/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 <!---LeetCode Topics End-->
