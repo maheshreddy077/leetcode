@@ -1,7 +1,7 @@
 class Solution {
     public int arraySign(int[] nums) {
-        int count = 0;
 
+        int count = 0;
         for (int val : nums) {
             if (val == 0) {
                 return 0;
@@ -10,11 +10,6 @@ class Solution {
                 count++;
             }
         }
-
-        if (count % 2 == 0) {
-            return 1;
-        } else {
-            return -1;
-        }
+        return count % 2 == 0 ? 1 : -1;
     }
 }
