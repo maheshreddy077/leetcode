@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/maheshreddy077/leetcode/tree/master/0392-is-subsequence) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/maheshreddy077/leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/maheshreddy077/leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Stack
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/maheshreddy077/leetcode/tree/master/0392-is-subsequence) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/maheshreddy077/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/maheshreddy077/leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/maheshreddy077/leetcode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
@@ -73,4 +75,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1822-sign-of-the-product-of-an-array](https://github.com/maheshreddy077/leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/maheshreddy077/leetcode/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
