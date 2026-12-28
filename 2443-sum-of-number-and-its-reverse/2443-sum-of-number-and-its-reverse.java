@@ -1,4 +1,5 @@
 class Solution {
+
     private int revNum(int num) {
         int number = 0;
         while (num != 0) {
@@ -11,7 +12,7 @@ class Solution {
 
     public boolean sumOfNumberAndReverse(int num) {
 
-        for (int n = 0; n <= num; n++) {
+        for (int n = num; n >= 0; n--) {
             int rev = revNum(n);
             if (n + rev == num) {
                 return true;
