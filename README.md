@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1822-sign-of-the-product-of-an-array](https://github.com/maheshreddy077/leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
+| [2443-sum-of-number-and-its-reverse](https://github.com/maheshreddy077/leetcode/tree/master/2443-sum-of-number-and-its-reverse) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -96,4 +97,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2367-number-of-arithmetic-triplets](https://github.com/maheshreddy077/leetcode/tree/master/2367-number-of-arithmetic-triplets) |
+| [2443-sum-of-number-and-its-reverse](https://github.com/maheshreddy077/leetcode/tree/master/2443-sum-of-number-and-its-reverse) |
 <!---LeetCode Topics End-->
