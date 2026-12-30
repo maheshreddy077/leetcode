@@ -12,7 +12,7 @@ class Solution {
 
         int count = 0;
         for (String k1 : m1.keySet()) {
-            if (m1.get(k1) == 1 && m2.containsKey(k1) && m2.get(k1) == 1) {
+            if (m1.get(k1) == 1 && m2.getOrDefault(k1, 0) == 1) {
                 count++;
             }
         }
