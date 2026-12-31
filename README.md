@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/maheshreddy077/leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/maheshreddy077/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [3340-check-balanced-string](https://github.com/maheshreddy077/leetcode/tree/master/3340-check-balanced-string) |
+| [3894-traffic-signal-color](https://github.com/maheshreddy077/leetcode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/maheshreddy077/leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2460-apply-operations-to-an-array](https://github.com/maheshreddy077/leetcode/tree/master/2460-apply-operations-to-an-array) |
 | [2562-find-the-array-concatenation-value](https://github.com/maheshreddy077/leetcode/tree/master/2562-find-the-array-concatenation-value) |
+| [3894-traffic-signal-color](https://github.com/maheshreddy077/leetcode/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1822-sign-of-the-product-of-an-array](https://github.com/maheshreddy077/leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2443-sum-of-number-and-its-reverse](https://github.com/maheshreddy077/leetcode/tree/master/2443-sum-of-number-and-its-reverse) |
+| [3894-traffic-signal-color](https://github.com/maheshreddy077/leetcode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
