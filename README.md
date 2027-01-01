@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1051-height-checker](https://github.com/maheshreddy077/leetcode/tree/master/1051-height-checker) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/maheshreddy077/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/maheshreddy077/leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1816-truncate-sentence](https://github.com/maheshreddy077/leetcode/tree/master/1816-truncate-sentence) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/maheshreddy077/leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/maheshreddy077/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/maheshreddy077/leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/maheshreddy077/leetcode/tree/master/0392-is-subsequence) |
+| [1816-truncate-sentence](https://github.com/maheshreddy077/leetcode/tree/master/1816-truncate-sentence) |
 | [1844-replace-all-digits-with-characters](https://github.com/maheshreddy077/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/maheshreddy077/leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/maheshreddy077/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
